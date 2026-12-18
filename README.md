@@ -14,11 +14,24 @@ versione:
 - `photocraft-<versione>-windows-x64-portable.zip` è la stessa versione senza installazione, da
   scompattare in una cartella.
 
-I file non sono firmati e Windows può avvisare che l'editore è sconosciuto: si va avanti con
-«Ulteriori informazioni», poi «Esegui comunque».
+## La prima volta su un PC
 
-Una volta installato, R3Foto guarda all'avvio se qui c'è una versione nuova e propone di
-installarla. Il controllo si spegne dalle Preferenze.
+Dalla 0.24.9 i file sono firmati da Studio Errealcubo con un certificato dello studio, che Windows
+non conosce finché non glielo si presenta. Su ogni PC, una volta sola:
+
+1. si scarica la cartella `certificato` (i due file `StudioErrealcubo.cer` e
+   `installa-certificato.bat`, nella stessa cartella) e si fa doppio clic su
+   `installa-certificato.bat`. Windows chiede se installare il certificato: si risponde Sì.
+   L'impronta che mostra deve essere `323319F8 7E2C4B4A AF85C8B3 58E85D92 A26B2818`;
+2. si installa a mano l'ultima versione con l'MSI.
+
+Da lì in poi R3Foto guarda all'avvio se qui c'è una versione nuova, la propone e la installa da
+solo con «Aggiorna e riavvia». Il controllo si spegne dalle Preferenze.
+
+Senza il certificato R3Foto propone comunque le versioni nuove, ma il tasto è «Scarica»: apre
+questa pagina e l'MSI si installa a mano, sopra la versione vecchia. Scaricando, Windows può
+avvisare che l'editore non è verificato: si va avanti con «Ulteriori informazioni», poi
+«Esegui comunque».
 
 ## Licenza
 
